@@ -1,0 +1,15 @@
+{
+  "name": "kanshi-connectors",
+  "version": "0.1.0",
+  "description": "Connector adapters for Kanshi — ingest agent events from OpenClaw/Moltbook/4claw/webhooks (no key custody).",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "vitest": "^1.1.9"
+  }
+}
